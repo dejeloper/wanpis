@@ -1,7 +1,7 @@
 Capítulo 7
 Entendiendo la ley
 
-José apareció en la videollamada con una limonada de coco en la mano y una sonrisa cansada dibujada en el rostro. En las distintas ventanas se alcanzaban a ver habitaciones iluminadas por luces cálidas, camas desordenadas, tazas de café olvidadas sobre escritorios y ventiladores girando lentamente en el techo. Alguien estaba en pijama; otro permanecía medio acostado en un sofá, sosteniendo el celular desde un ángulo incómodo.
+Al día siguiente, ya de noche, José apareció en la videollamada con una limonada de coco en la mano y una sonrisa cansada dibujada en el rostro. En las distintas ventanas se alcanzaban a ver habitaciones iluminadas por luces cálidas, camas desordenadas, tazas de café olvidadas sobre escritorios y ventiladores girando lentamente en el techo. Alguien estaba en pijama; otro permanecía medio acostado en un sofá, sosteniendo el celular desde un ángulo incómodo.
 —Buenas noches, nakamas —dijo José, levantando el vaso—. Tengo la primera pista.
 —¡Eso! —gritó el entusiasta—. ¡Cuenta todo!
 —Sí, pero esta vez sin ocultar las partes donde haces algo estúpido —añadió el escéptico.
@@ -61,15 +61,15 @@ Hubo un breve silencio.
 José siguió desplazándose por el documento.
 —También entendí otra cosa importante: aquí el tiempo funciona raro.
 —¿Raro cómo? —preguntó la pensativa.
-—Cada pista tiene su propio temporizador. El tiempo empieza desde la primera persona asignada a ese destino que escanea el código.
+—Cada pista tiene su propio temporizador. El tiempo empieza a correr desde que se libera la pista, y corre igual para todos los asignados a ese destino, la encuentre alguien o no.
 Las ventanas quedaron en silencio.
 —Espera… ¿qué? —dijo el escéptico.
 José asintió.
-—Supongamos que yo fui el primero en encontrar una pista. Desde ese momento empieza el tiempo oficial de ese destino. Si dos mil personas más tienen asignada esa misma pista y la encuentran después, todas quedan amarradas al mismo reloj, incluso si llegaron cuatro días tarde. Quienes van por otras rutas tienen sus propios tiempos.
+—Supongamos que a mí y a dos mil personas más nos asignan la misma pista. Desde que se libera empieza el tiempo oficial de ese destino, y todos quedamos amarrados al mismo reloj, incluso quien llega cuando ya casi se acaba. Quienes van por otras rutas tienen sus propios tiempos. Hay que tener en cuenta que no todos tenemos la misma pista 2 o 3; también entendí que mi pista 10 puede ser la pista 8 de alguien más.
 —O sea que todos los que comparten esa pista reciben la siguiente al mismo tiempo.
 —Exactamente. Siempre y cuando hayan conseguido la actual antes de que se cierre la etapa.
 —Eso cambia completamente la estrategia —dijo el práctico.
-—Sí. Porque ya no importa solo resolver la pista. También importa qué tan temprano alguien activa el reloj para todos los que comparten su pista.
+—Sí. Porque ya no importa solo resolver la pista. También importa qué tan temprano la resuelves, porque el reloj corre para todos los que comparten tu pista.
 El entusiasta soltó una risa nerviosa.
 —Eso suena estresante.
 —Mucho.
