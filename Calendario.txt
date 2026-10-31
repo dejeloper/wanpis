@@ -1,238 +1,291 @@
 Calendario
- 
-┌──────────┬───────┬──────────────────────────────────────────────────────────────┬──────────────────────────┬─────────┐
-│ Día      │ Sem.  │ Sucesos                                                      │ Participantes            │ Cap.    │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 0.1~     │ Jue   │ Semana anterior al juego. Noticia de Oda (el evento empieza  │ -                        │ 1       │
-│          │       │ "la próxima semana"); llamada con amigos; 00:12 a. m.:       │                          │         │
-│          │       │ escribe "Mi propio One Piece" y decide ir                    │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 0.2~     │ Lun   │ Sara rompe el plan ("Te odio, José"); "Primera ubicación     │ -                        │ 2       │
-│          │       │ liberada" (poema 1): inicio del juego en cinco días; deduce  │                          │         │
-│          │       │ Cartagena                                                    │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 0.3~     │ Jue   │ "Unos días" después de Sara. Compra el tiquete; noche        │ -                        │ 3       │
-│          │       │ (pasadas las 11): anuncia a sus amigos que se va; casi a     │                          │         │
-│          │       │ medianoche empaca (termo de Sara)                            │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 0.4~     │ Vie   │ Mensaje a Sara (carta en el apartamento); cambia dólares;    │ Global 0                 │ 3       │
-│          │       │ vuelo 11 a. m. a Cartagena (con retraso); hostal poco        │                          │         │
-│          │       │ después de las 2 p. m.; siesta; en recepción se cruza con    │                          │         │
-│          │       │ Alexis y una chica peruana; Torre del Reloj; cerca de        │                          │         │
-│          │       │ medianoche aparece el reloj y el contador (0)                │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 1~       │ Sáb   │ Despierta a menos de dos horas del cero; museo aún cerrado;  │ Global 0 → 2             │ 4-6     │
-│          │       │ 10 a. m. inicio del juego (72:00:00, 0 participantes); Museo │ José 1º, Alexis 2º       │         │
-│          │       │ de la Inquisición; Taka: José nº 1, Alexis nº 2; ~4 p. m.    │                          │         │
-│          │       │ termina la fila; arepas con Alexis; atardecer en la muralla; │                          │         │
-│          │       │ correos y reglas; trabaja (le pide ayuda de soporte a un     │                          │         │
-│          │       │ amigo); llamada con Sara                                     │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 2~       │ Dom   │ Noche: videollamada con amigos (Muwi, reglas, 43.756         │ Global 43.756            │ 7       │
-│          │       │ participantes; "apenas han pasado dos días")                 │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 3-7~     │       │ "Los primeros días" en Cartagena (5 días, fijado en el       │ Global 47.524            │ 8       │
-│          │       │ calendario): trabajo, cuaderno azul, Polaroid, reloj;        │                          │         │
-│          │       │ algunas llamadas con su madre; bar con Alexis, el italiano y │                          │         │
-│          │       │ el francés; 47.524 participantes. Día 4, ~10 a. m.: cierra   │                          │         │
-│          │       │ la pista 1                                                   │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 8~       │ Sáb   │ 6 p. m.: poema 2 (piensa en México); investiga; madrugada (4 │ -                        │ 8       │
-│          │       │ a. m.): despierta del sueño del jaguar                       │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 9~       │ Dom   │ Playa al amanecer; el banco de Taka; reunión de trabajo;     │ -                        │ 9       │
-│          │       │ Alexis avisa que vuela mañana (~mediodía); Cholula / Chichén │                          │         │
-│          │       │ Itzá / Tenochtitlán; compra vuelo (mañana 8 p. m.); cena sin │                          │         │
-│          │       │ encontrar alojamiento; trabaja 11 p. m.-3 a. m.; plan de     │                          │         │
-│          │       │ datos para México; mensaje de Sara                           │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 10~      │ Lun   │ Entrega trabajo (<10 a. m.); lavandería; duerme hasta las 5; │ -                        │ 9       │
-│          │       │ reserva hostal en CDMX (3 días); cambia dólares por pesos;   │                          │         │
-│          │       │ vuelo 8 p. m. (4 h); ~2 a. m. sale de migración; tacos       │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 11~      │ Mar   │ Al abrir el metro va al hostal; Museo de Antropología;       │ -                        │ 9-10    │
-│          │       │ librería (revistas); 3 candidatos (+ Mérida y Veracruz)      │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 12~      │ Mié   │ 6 a. m. emergencia del cliente (todo el día); ~6 p. m. llora │ Global 47.473            │ 10      │
-│          │       │ en la ducha; 9 p. m. decide Cholula; cuenta regresiva de la  │ Etapa 2: 0               │         │
-│          │       │ etapa 2 (contador general 47.473); Sara lo llama             │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 13~      │ Jue   │ Bus a Puebla (deja el portátil en CDMX); Cholula; ~10 a. m.  │ Etapa 2: 0               │ 11      │
-│          │       │ abre pista 2 (72 h, 0 participantes); guía: el agua no era   │                          │         │
-│          │       │ sagrada ahí; taxi al aeropuerto de CDMX; llega a Mérida ~6   │                          │         │
-│          │       │ p. m.; hostal                                                │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 14~      │ Vie   │ Tren a Chichén Itzá; guía: Tayasal/Flores; taxi a Mérida;    │ -                        │ 11-12   │
-│          │       │ vuelo 3 p. m. a CDMX; recoge sus cosas en el hostal; llama a │                          │         │
-│          │       │ su madre (le promete el cumpleaños "aunque falta mucho":     │                          │         │
-│          │       │ mentira); vuelo 7 p. m. a Guatemala; 9 p. m. hostal; sueño   │                          │         │
-│          │       │ de Sara y el espejo                                          │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 15~      │ Sáb   │ 4 a. m. despierta; vuelo 6 a. m. a Flores; van con Manuel,   │ Global 47.473            │ 12-14   │
-│          │       │ Martina y Alessandro; hostal sin reserva (paga noche a       │ Flores 131/8.500         │         │
-│          │       │ noche); 8:20 a. m. James; José nº 18.646 (de 47.473); 131 de │ Etapa 2: ~19.000         │         │
-│          │       │ 8.500; ~11 a. m.: faltan casi 23 h; siesta; cantina con      │ José nº 18.646           │         │
-│          │       │ Manuel y Martina; compra datos                               │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 16~      │ Dom   │ 7:50 a. m. Tikal (5 h de caminata); ~10 a. m. (deducido)     │ Global 21.341            │ 14      │
-│          │       │ cierra pista 2; regreso: 21.341 participantes; almuerzo en   │ Flores 137/8.500         │         │
-│          │       │ Flores; noche: su ayudante de soporte ya no estará; 137      │                          │         │
-│          │       │ completaron la pista; foto de Alexis                         │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 17~      │ Lun   │ Pescadores al amanecer; poema 3 ya publicado ("dos días      │ -                        │ 15      │
-│          │       │ después" de James); sistema de tickets; ~1 p. m. llama a su  │                          │         │
-│          │       │ madre: no irá al cumpleaños, irá antes; tickets hasta las 3  │                          │         │
-│          │       │ a. m.                                                        │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 18~      │ Mar   │ 8 a. m. desayuno con Manuel y Martina (vuelan a Miami esa    │ -                        │ 15      │
-│          │       │ tarde; Manuel confiesa que vende seguros); vuelo a Colombia  │                          │         │
-│          │       │ para mañana; descifra el poema 3 hasta las 4 a. m.           │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 19~      │ Mié   │ Vuelo a Colombia; llama a su madre: ella le sugiere          │ -                        │ 16      │
-│          │       │ descansar y verse el sábado                                  │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 20-21~   │ J-V   │ En Colombia (2 días, fijado en el calendario): plataforma de │ -                        │ 16      │
-│          │       │ tickets, cierra temas de trabajo, valida el viaje, estudia   │                          │         │
-│          │       │ cómo monetizarlo, repasa el contrato; ya trae los regalos de │                          │         │
-│          │       │ Guatemala y los boletos a Miami                              │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 22       │ Sáb   │ Dos sueños (el padre; el regazo), que recuerda; desayuno en  │ -                        │ 16-17   │
-│          │       │ casa de su madre (Horacio, cuñada, sobrinos y Sara); charla  │                          │         │
-│          │       │ definitiva con Sara; noche: "gracias" a su hermano; Martina  │                          │         │
-│          │       │ le recomienda a Elizabeth y agenda cita                      │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 23-29~   │ D-S   │ "Los días siguientes" (7 días, fijado en el calendario):     │ -                        │ 17      │
-│          │       │ pantallas, correos y trabajo; documentación para su nuevo    │                          │         │
-│          │       │ método de ingresos; arreglos del apartamento                 │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 30       │ Dom   │ Víspera de la salida: cliente nuevo, abogado, contador;      │ -                        │ 17      │
-│          │       │ hotel en Miami; acuerdo con el dueño del apartamento y       │                          │         │
-│          │       │ limpieza; fotos en la bitácora de Muwi; relee el poema 3 en  │                          │         │
-│          │       │ el cuaderno; maleta; escribe a Manuel; acuerda con sus       │                          │         │
-│          │       │ amigos una llamada a las 11 p. m.                            │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 31~      │ Lun   │ Sara aparece ("Ya no vale la pena"); vuelo 10 a. m. a Miami; │ -                        │ 17      │
-│          │       │ migración insistente; torre con Manuel y Martina; acostado   │                          │         │
-│          │       │ antes de las 11 p. m.                                        │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 32~      │ Mar   │ 6 a. m. aeropuerto; vuelo 8 a. m. a Bermudas (2,5 h);        │ -                        │ 17      │
-│          │       │ Hamilton, hotel con desayuno; Victoria Park, catedrales,     │                          │         │
-│          │       │ museo interactivo; Elbow Beach; noche: la videollamada con   │                          │         │
-│          │       │ amigos (promesa de verse si llega al final); llora           │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 33~      │ Mié   │ Contador en 15.322; scooter; fuerte St. Catherine; 11 a. m.  │ Global 15.322            │ 18      │
-│          │       │ abre pista 3 (72 h); Causeway: video a su madre; faro de     │ Bermudas 1/71 → 3/71     │         │
-│          │       │ Gibbs: Helena Fairchild; José nº 1 de 71; el rubio           │ José 1º                  │         │
-│          │       │ (Kendrick) y su grupo; té y faro al atardecer. Cumpleaños de │                          │         │
-│          │       │ su madre (cap. 19: "dos días antes")                         │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 34~      │ Jue   │ Bote al amanecer, kayak, surf, snorkel, Crystal Caves,       │ Bermudas 23/71           │ 19      │
-│          │       │ acuario y zoológico; noche: trabaja; en Muwi, su foto de la  │                          │         │
-│          │       │ tarjeta y fotos de Alexis; 23 de 71, falta más de un día     │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 35~      │ Vie   │ Correo: debe volver por un documento (Miami y Bogotá);       │ -                        │ 19      │
-│          │       │ boleto a Miami para el domingo y hotel 3 noches; escribe a   │                          │         │
-│          │       │ Manuel y Martina; playa; su madre ve el video y llama: la    │                          │         │
-│          │       │ tregua; almuerzo de mariscos; papeleo                        │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 36~      │ Sáb   │ (No narrado) ~11 a. m. cierra la pista 3 (deducido)          │ -                        │ -       │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 37       │ Dom   │ Tarde: bus al aeropuerto; vuelo Bermudas-Miami (~2 h)        │ -                        │ 19      │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 38~      │ Lun   │ Starbucks; restaurante con Manuel (idea de negocio); asesor  │ -                        │ 20      │
-│          │       │ cubano (LLC); bar con Martina; correo de Elizabeth; trabaja  │                          │         │
-│          │       │ hasta ~2 a. m.                                               │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 39~      │ Mar   │ Caminata; contador colombiano; plataforma web y hojas de     │ -                        │ 20      │
-│          │       │ vida; tarde: 1ª sesión con Elizabeth (1 h 30); antes de las  │                          │         │
-│          │       │ 10 p. m.: lee el poema 4, faltan 52 h (hora de Miami); foto  │                          │         │
-│          │       │ de Alexis con una chica oriental (Malaya)                    │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 40~      │ Mié   │ 3:50 a. m. sueño de la juguetería; aeropuerto: faltan 43 h;  │ -                        │ 21-22   │
-│          │       │ Telegram con Alexis; vuelo 8 a. m. a París; ~10 p. m.        │                          │         │
-│          │       │ aterriza; olvidó cambiar el vuelo a Islandia: lo pasa al     │                          │         │
-│          │       │ jueves 6 p. m. (10 €); ~11 p. m. bus equivocado; hostal      │                          │         │
-│          │       │ equivocado (cerca del aeropuerto)                            │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 41~      │ Jue   │ Trabaja de madrugada; ~7 a. m. café con Alexis y Malaya      │ Global 12.402            │ 22-23   │
-│          │       │ (llega tarde); Polaroid cerca de la Concordia; pirámide del  │                          │         │
-│          │       │ Louvre; crêpes; Monet; jardines; Mitfahrbänkli; foto con la  │                          │         │
-│          │       │ torre Eiffel al fondo; amigos en Muwi; vuelo 6 p. m.; 8:30   │                          │         │
-│          │       │ p. m. Keflavík; 12.402 participantes; faltan algo más de 11  │                          │         │
-│          │       │ h; Flybus; hotel ecológico; llama a su madre                 │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 42~      │ Vie   │ ~7 a. m. (hora de Islandia) abre pista 4 (60 h); 58 h al     │ Reikiavik 2/463          │ 23-25   │
-│          │       │ terminar el café; chaqueta y guantes; Hallgrímskirkja;       │ José 1º                  │         │
-│          │       │ Thomas (foto); Bartolomé; ~11:30 José nº 1 de 463 (quedan    │                          │         │
-│          │       │ menos de 56 h); café con Bartolomé (libre hasta las 3);      │                          │         │
-│          │       │ Kjötsúpa; Einar; casi 5 p. m.: reserva tours; foro           │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 43~      │ Sáb   │ 8 a. m. termales con Jacobo; tapas islandesas; llama a su    │ -                        │ 26      │
-│          │       │ madre y le manda fotos; sale a comprar ropa térmica y botas  │                          │         │
-│          │       │ (en el cap. 28 ya las tiene)                                 │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 44~      │ Dom   │ Círculo Dorado con Theo: Þingvellir, Geysir/Strokkur,        │ -                        │ 27      │
-│          │       │ Gullfoss, Brúarhlöð, Faxi, Kerið; ~7 p. m. cierra la pista 4 │                          │         │
-│          │       │ (deducido: 60 h)                                             │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 45~      │ Lun   │ 257 de 463; ya tiene boleto a Colombia con escala en Madrid; │ Global 12.145            │ 28-30   │
-│          │       │ 6:30 a. m. costa sur con Theo y Bartolomé (Seljalandsfoss,   │ Reikiavik 257/463        │         │
-│          │       │ Gljúfrabúi, Skógafoss, Reynisfjara, Vík, Jökulsárlón);       │                          │         │
-│          │       │ Hella: historia de Bartolomé; poema 5 ya publicado; de       │                          │         │
-│          │       │ regreso, antes de las 10 p. m.: faltan 63 h, 12.145          │                          │         │
-│          │       │ participantes; nakamas con Bartolomé (a él lo lleva a        │                          │         │
-│          │       │ Barcelona); casi 10 p. m. Reikiavik; hotel rural; auroras;   │                          │         │
-│          │       │ el espejo                                                    │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 46~      │ Mar   │ 8 a. m. spa; sueño de la puerta y los tres caminos;          │ -                        │ 31      │
-│          │       │ Reikiavik; periódico; aeropuerto: mensaje de Malaya          │                          │         │
-│          │       │ (Bruselas), correos en crisis; vuelo a Madrid (4 h 30): el   │                          │         │
-│          │       │ hombre del avión ("Souk", Magreb); cancela el vuelo a        │                          │         │
-│          │       │ Colombia; migración; llamada del cliente más antiguo; hotel; │                          │         │
-│          │       │ lo arregla; lista; duerme toda la noche                      │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 47~      │ Mié   │ Temprano: escribe a Elizabeth (casi medianoche en Colombia); │ -                        │ 32-33   │
-│          │       │ correos hasta las 8 a. m. (la pista 5 abre mañana a las 3 p. │                          │         │
-│          │       │ m.); extiende el hotel una noche; lavandería; coworking      │                          │         │
-│          │       │ (Magreb); gambas; revistas; Reina Sofía (Guernica, Juan      │                          │         │
-│          │       │ Gris); manda los abrigos a la lavandería del hotel (listos   │                          │         │
-│          │       │ mañana antes del mediodía); correo a clientes (tickets); en  │                          │         │
-│          │       │ Muwi, Nguyen y Kendrick; sesión corta con Elizabeth (cuero,  │                          │         │
-│          │       │ espejo); Malaya: Ypres, pausa, Alexis volvió a Alemania;     │                          │         │
-│          │       │ diario; sueño del desierto                                   │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 48       │ Jue   │ Despierta con la garganta seca (no recuerda el sueño); antes │ Fez 2/215                │ 34-35   │
-│          │       │ de las 7 a. m. faltan menos de 9 h; deduce Fez               │                          │         │
-│          │       │ (marroquinería); desayuno: vuelos directos solo vie/dom      │                          │         │
-│          │       │ (agotados); compra Málaga-Fez 22:30; llamada de su madre;    │                          │         │
-│          │       │ tren Madrid-Málaga (100 €, llega 20:00); recupera el termo;  │                          │         │
-│          │       │ deja el hotel poco antes del mediodía; 15:00 abre pista 5    │                          │         │
-│          │       │ (215 asignados, cierre lunes 12:00); 2 de 215; reserva 5     │                          │         │
-│          │       │ noches en Fez; pausa con Bartolomé; despega poco después de  │                          │         │
-│          │       │ las 22:30; ~medianoche aterriza en Fez; duerme en el         │                          │         │
-│          │       │ aeropuerto                                                   │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 49~      │ Vie   │ Policía ("ya casi amanece"); vuelve a dormir; taxi (100      │ Global 11.885            │ 35-37   │
-│          │       │ dírhams); Puerta Azul; se pierde; un niño lo guía al riad    │ Fez 2/215                │         │
-│          │       │ (casi las 10 a. m.; atrasa el reloj una hora); té en la      │                          │         │
-│          │       │ terraza; Hammam; correo de Manuel (software pospuesto); 2 de │                          │         │
-│          │       │ 215, menos de 72 h, 11.885 participantes; cuscús y tajín;    │                          │         │
-│          │       │ mapa y té con el vendedor; vuelve al riad; trabaja ~1 h;     │                          │         │
-│          │       │ Bartolomé ya tiene su pista en Barcelona (en pausa) y        │                          │         │
-│          │       │ propone una nakama; se duerme                                │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 50~      │ Sáb   │ (No narrado aún) José espera hallar la pista este día (cap.  │ -                        │ -       │
-│          │       │ 37); el cap. 38 está vacío                                   │                          │         │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 51~      │ Dom   │ (No narrado; la pista 5 sigue abierta)                       │ -                        │ -       │
-├──────────┼───────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 52       │ Lun   │ 12:00 cierra la pista 5                                      │ -                        │ 35, 37  │
-└──────────┴───────┴──────────────────────────────────────────────────────────────┴──────────────────────────┴─────────┘
+┌──────────┬───────────────┬──────────────────────────────────────────────────────────────┬──────────────────────────┬─────────┐
+│ Día      │ Fecha         │ Sucesos                                                      │ Participantes            │ Cap.    │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 0.1~     │ Jue 11 sep    │ Semana anterior al juego. Noticia de Oda (el evento empieza  │ -                        │ 1       │
+│          │               │ "la próxima semana"); llamada con amigos; ya pasada la       │                          │         │
+│          │               │ medianoche (vie, 00:12 a. m.) escribe "Mi propio One Piece"  │                          │         │
+│          │               │ y decide ir                                                  │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 0.2~     │ Lun 15 sep    │ Sara rompe el plan ("Te odio, José"); "Primera ubicación     │ -                        │ 2       │
+│          │               │ liberada" (poema 1): inicio del juego en cinco días; deduce  │                          │         │
+│          │               │ Cartagena                                                    │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 0.3~     │ Jue 18 sep    │ "Unos días" después de Sara. Compra el tiquete; noche        │ -                        │ 3       │
+│          │               │ (pasadas las 11): anuncia a sus amigos que se va; casi a     │                          │         │
+│          │               │ medianoche empaca (termo de Sara)                            │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 0.4~     │ Vie 19 sep    │ Mensaje a Sara (carta en el apartamento); cambia dólares;    │ Global 0                 │ 3       │
+│          │               │ vuelo 11 a. m. a Cartagena (con retraso); hostal poco        │                          │         │
+│          │               │ después de las 2 p. m.; siesta; en recepción se cruza con    │                          │         │
+│          │               │ Alexis y una chica peruana; Torre del Reloj; cerca de        │                          │         │
+│          │               │ medianoche aparece el reloj y el contador (0)                │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 1~       │ Sáb 20 sep    │ Despierta a menos de dos horas del cero; museo aún cerrado;  │ Global 0 → 2             │ 4-6     │
+│          │               │ ~10 a. m. (deducido) inicio del juego (72:00:00, 0           │ José 1º, Alexis 2º       │         │
+│          │               │ participantes); Museo de la Inquisición; Taka: José nº 1,    │                          │         │
+│          │               │ Alexis nº 2; ~4 p. m. termina la fila; arepas con Alexis;    │                          │         │
+│          │               │ atardecer en la muralla; correos y reglas; trabaja (le pide  │                          │         │
+│          │               │ ayuda de soporte a un amigo); llamada con Sara               │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 2~       │ Dom 21 sep    │ Noche: videollamada con amigos (Muwi, reglas, 43.756         │ Global 43.756            │ 7       │
+│          │               │ participantes; "apenas han pasado dos días")                 │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 3-7~     │ 22-26 sep     │ "Los primeros días" en Cartagena (5 días, fijado en el       │ Global 47.524            │ 8       │
+│          │               │ calendario): trabajo, cuaderno azul, Polaroid, reloj;        │                          │         │
+│          │               │ algunas llamadas con su madre; bar con Alexis, el italiano y │                          │         │
+│          │               │ el francés; 47.524 participantes. Día 4, ~10 a. m.: cierra   │                          │         │
+│          │               │ la pista 1                                                   │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 8~       │ Sáb 27 sep    │ 6 p. m.: poema 2 (piensa en México); investiga; madrugada (4 │ -                        │ 8       │
+│          │               │ a. m.): despierta del sueño del jaguar                       │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 9~       │ Dom 28 sep    │ Playa al amanecer; el banco de Taka; reunión de trabajo;     │ -                        │ 9       │
+│          │               │ Alexis avisa que vuela mañana (~mediodía); Cholula / Chichén │                          │         │
+│          │               │ Itzá / Tenochtitlán; compra vuelo (mañana 8 p. m.); cena sin │                          │         │
+│          │               │ encontrar alojamiento; trabaja 11 p. m.-3 a. m.; plan de     │                          │         │
+│          │               │ datos para México; mensaje de Sara                           │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 10~      │ Lun 29 sep    │ Entrega trabajo (<10 a. m.); lavandería; duerme hasta las 5; │ -                        │ 9       │
+│          │               │ reserva hostal en CDMX (3 días); cambia dólares por pesos;   │                          │         │
+│          │               │ vuelo 8 p. m. (4 h); ~2 a. m. sale de migración; tacos       │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 11~      │ Mar 30 sep    │ Al abrir el metro va al hostal; Museo de Antropología;       │ -                        │ 9-10    │
+│          │               │ librería (revistas); 3 candidatos (+ Mérida y Veracruz)      │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 12~      │ Mié  1 oct    │ 6 a. m. emergencia del cliente (todo el día); ~6 p. m. llora │ Global 47.473            │ 10      │
+│          │               │ en la ducha; 9 p. m. decide Cholula; cuenta regresiva de la  │ Etapa 2: 0               │         │
+│          │               │ etapa 2 (contador general 47.473); Sara lo llama             │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 13~      │ Jue  2 oct    │ Bus a Puebla (deja el portátil en CDMX); Cholula; ~10 a. m.  │ Etapa 2: 0               │ 11      │
+│          │               │ abre pista 2 (72 h, 0 participantes); guía: el agua no era   │                          │         │
+│          │               │ sagrada ahí; taxi al aeropuerto de CDMX; llega a Mérida ~6   │                          │         │
+│          │               │ p. m.; hostal                                                │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 14~      │ Vie  3 oct    │ Tren a Chichén Itzá; guía: Tayasal/Flores; taxi a Mérida;    │ -                        │ 11-12   │
+│          │               │ vuelo 3 p. m. a CDMX; recoge sus cosas en el hostal; llama a │                          │         │
+│          │               │ su madre (le promete el cumpleaños "aunque falta mucho":     │                          │         │
+│          │               │ mentira); vuelo 7 p. m. a Guatemala; casi 10 p. m. sale del  │                          │         │
+│          │               │ aeropuerto; hostal; sueño de Sara y el espejo                │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 15~      │ Sáb  4 oct    │ 4 a. m. despierta; vuelo 6 a. m. a Flores; van con Manuel,   │ Global 47.473            │ 12-14   │
+│          │               │ Martina y Alessandro; hostal sin reserva (paga noche a       │ Flores 131/8.500         │         │
+│          │               │ noche); 8:20 a. m. James; José nº 18.646 (de 47.473); 131 de │ Etapa 2: ~19.000         │         │
+│          │               │ 8.500; ~11 a. m.: faltan casi 23 h; siesta; cantina con      │ José nº 18.646           │         │
+│          │               │ Manuel y Martina; compra datos                               │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 16~      │ Dom  5 oct    │ 7:50 a. m. Tikal (5 h de caminata); ~10 a. m. (deducido)     │ Global 21.341            │ 14      │
+│          │               │ cierra pista 2; regreso: 21.341 participantes; almuerzo en   │ Flores 137/8.500         │         │
+│          │               │ Flores; noche: su ayudante de soporte ya no estará; 137      │                          │         │
+│          │               │ completaron la pista; foto de Alexis                         │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 17~      │ Lun  6 oct    │ Pescadores al amanecer; poema 3 ya publicado ("dos días      │ -                        │ 15      │
+│          │               │ después" de James); sistema de tickets; ~1 p. m. llama a su  │                          │         │
+│          │               │ madre: no irá al cumpleaños, irá antes; tickets hasta las 3  │                          │         │
+│          │               │ a. m.                                                        │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 18~      │ Mar  7 oct    │ 8 a. m. desayuno con Manuel y Martina (vuelan a Miami esa    │ -                        │ 15      │
+│          │               │ tarde; Manuel confiesa que vende seguros); vuelo a Colombia  │                          │         │
+│          │               │ para mañana; descifra el poema 3 hasta las 4 a. m.           │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 19~      │ Mié  8 oct    │ Vuelo a Colombia; llama a su madre: ella le sugiere          │ -                        │ 16      │
+│          │               │ descansar y verse el sábado                                  │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 20-21~   │ 9-10 oct      │ En Colombia (2 días, fijado en el calendario): plataforma de │ -                        │ 16      │
+│          │               │ tickets, cierra temas de trabajo, valida el viaje, estudia   │                          │         │
+│          │               │ cómo monetizarlo, repasa el contrato; ya trae los regalos de │                          │         │
+│          │               │ Guatemala y los boletos a Miami                              │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 22       │ Sáb 11 oct    │ Dos sueños (el padre; el regazo), que recuerda; desayuno en  │ -                        │ 16-17   │
+│          │               │ casa de su madre (Horacio, cuñada, sobrinos y Sara); charla  │                          │         │
+│          │               │ definitiva con Sara; noche: "gracias" a su hermano; Martina  │                          │         │
+│          │               │ le recomienda a Elizabeth y agenda cita                      │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 23-29~   │ 12-18 oct     │ "Los días siguientes" (7 días, fijado en el calendario):     │ -                        │ 17      │
+│          │               │ pantallas, correos y trabajo; documentación para su nuevo    │                          │         │
+│          │               │ método de ingresos; arreglos del apartamento                 │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 30       │ Dom 19 oct    │ Víspera de la salida: cliente nuevo, abogado, contador;      │ -                        │ 17      │
+│          │               │ hotel en Miami; acuerdo con el dueño del apartamento y       │                          │         │
+│          │               │ limpieza; fotos en la bitácora de Muwi; relee el poema 3 en  │                          │         │
+│          │               │ el cuaderno; maleta; escribe a Manuel; acuerda con sus       │                          │         │
+│          │               │ amigos una llamada a las 11 p. m.                            │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 31~      │ Lun 20 oct    │ Sara aparece ("Ya no vale la pena"); vuelo 10 a. m. a Miami; │ -                        │ 17      │
+│          │               │ migración insistente; torre con Manuel y Martina; acostado   │                          │         │
+│          │               │ antes de las 11 p. m.                                        │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 32~      │ Mar 21 oct    │ 6 a. m. aeropuerto; vuelo 8 a. m. a Bermudas (2,5 h);        │ -                        │ 17      │
+│          │               │ Hamilton, hotel con desayuno; Victoria Park, catedrales,     │                          │         │
+│          │               │ museo interactivo; Elbow Beach; noche: la videollamada con   │                          │         │
+│          │               │ amigos (promesa de verse si llega al final); llora           │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 33~      │ Mié 22 oct    │ Contador en 15.322; scooter; fuerte St. Catherine; 11 a. m.  │ Global 15.322            │ 18      │
+│          │               │ abre pista 3 (72 h); Causeway: video a su madre; faro de     │ Bermudas 1/71 → 3/71     │         │
+│          │               │ Gibbs: Helena Fairchild; José nº 1 de 71; el rubio           │ José 1º                  │         │
+│          │               │ (Kendrick) y su grupo; té y faro al atardecer. Cumpleaños de │                          │         │
+│          │               │ su madre (cap. 19: "dos días antes")                         │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 34~      │ Jue 23 oct    │ Bote al amanecer, kayak, surf, snorkel, Crystal Caves,       │ Bermudas 23/71           │ 19      │
+│          │               │ acuario y zoológico; noche: trabaja; en Muwi, su foto de la  │                          │         │
+│          │               │ tarjeta y fotos de Alexis; 23 de 71, falta más de un día     │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 35~      │ Vie 24 oct    │ Correo: debe volver por un documento (Miami y Bogotá);       │ -                        │ 19      │
+│          │               │ boleto a Miami para el domingo y hotel 3 noches; escribe a   │                          │         │
+│          │               │ Manuel y Martina; playa; su madre responde al video y José   │                          │         │
+│          │               │ la llama: la tregua; almuerzo de mariscos; papeleo           │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 36~      │ Sáb 25 oct    │ (No narrado) ~11 a. m. cierra la pista 3 (deducido)          │ -                        │ -       │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 37       │ Dom 26 oct    │ Tarde: bus al aeropuerto; vuelo Bermudas-Miami (~2 h)        │ -                        │ 19      │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 38~      │ Lun 27 oct    │ Starbucks; restaurante con Manuel (idea de negocio); asesor  │ -                        │ 20      │
+│          │               │ cubano (LLC); bar con Martina; correo de Elizabeth; trabaja  │                          │         │
+│          │               │ hasta ~2 a. m.                                               │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 39~      │ Mar 28 oct    │ Caminata; contador colombiano; plataforma web y hojas de     │ -                        │ 20      │
+│          │               │ vida; tarde: 1ª sesión con Elizabeth (1 h 30); antes de las  │                          │         │
+│          │               │ 10 p. m.: lee el poema 4, faltan 52 h (hora de Miami); foto  │                          │         │
+│          │               │ de Alexis con una chica oriental (Malaya)                    │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 40~      │ Mié 29 oct    │ 3:50 a. m. sueño de la juguetería; aeropuerto: faltan 43 h;  │ -                        │ 21-22   │
+│          │               │ Telegram con Alexis; vuelo 8 a. m. a París; ~10 p. m.        │                          │         │
+│          │               │ aterriza; olvidó cambiar el vuelo a Islandia: lo pasa al     │                          │         │
+│          │               │ jueves 6 p. m. (10 €); ~11 p. m. bus equivocado; hostal      │                          │         │
+│          │               │ equivocado (cerca del aeropuerto)                            │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 41~      │ Jue 30 oct    │ Trabaja de madrugada; ~7 a. m. café con Alexis y Malaya      │ Global 12.402            │ 22-23   │
+│          │               │ (llega tarde); Polaroid cerca de la Concordia; pirámide del  │                          │         │
+│          │               │ Louvre; crêpes; Monet; jardines; Mitfahrbänkli; foto con la  │                          │         │
+│          │               │ torre Eiffel al fondo; amigos en Muwi; vuelo 6 p. m.; 8:30   │                          │         │
+│          │               │ p. m. Keflavík; 12.402 participantes; faltan algo más de 11  │                          │         │
+│          │               │ h; Flybus; hotel ecológico; llama a su madre                 │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 42~      │ Vie 31 oct    │ ~7 a. m. (hora de Islandia) abre pista 4 (60 h); casi 9 a.   │ Reikiavik 2/463          │ 23-25   │
+│          │               │ m.: 58 h al terminar el café; chaqueta y guantes;            │ José 1º                  │         │
+│          │               │ Hallgrímskirkja; Thomas (foto); Bartolomé; pasadas las ~11   │                          │         │
+│          │               │ a. m. (deducido) José nº 1 de 463 (quedan menos de 56 h);    │                          │         │
+│          │               │ café con Bartolomé (libre hasta las 3); Kjötsúpa; Einar;     │                          │         │
+│          │               │ casi 5 p. m.: reserva tours; foro                            │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 43~      │ Sáb  1 nov    │ 8 a. m. termales con Jacobo; tapas islandesas; llama a su    │ -                        │ 26      │
+│          │               │ madre y le manda fotos; sale a comprar ropa térmica y botas  │                          │         │
+│          │               │ (en el cap. 28 ya las tiene)                                 │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 44~      │ Dom  2 nov    │ Círculo Dorado con Theo: Þingvellir, Geysir/Strokkur,        │ -                        │ 27      │
+│          │               │ Gullfoss, Brúarhlöð, Faxi, Kerið; ~7 p. m. cierra la pista 4 │                          │         │
+│          │               │ (deducido: 60 h)                                             │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 45~      │ Lun  3 nov    │ 257 de 463; ya tiene boleto a Colombia con escala en Madrid; │ Global 12.145            │ 28-30   │
+│          │               │ 6:30 a. m. costa sur con Theo y Bartolomé (Seljalandsfoss,   │ Reikiavik 257/463        │         │
+│          │               │ Gljúfrabúi, Skógafoss, Reynisfjara, Vík, Jökulsárlón);       │                          │         │
+│          │               │ Hella: historia de Bartolomé; poema 5 ya publicado; de       │                          │         │
+│          │               │ regreso, antes de las 10 p. m.: faltan 63 h, 12.145          │                          │         │
+│          │               │ participantes; nakamas con Bartolomé (a él lo lleva a        │                          │         │
+│          │               │ Barcelona); casi 10 p. m. Reikiavik; hotel rural; auroras;   │                          │         │
+│          │               │ el espejo                                                    │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 46~      │ Mar  4 nov    │ 8 a. m. spa; sueño de la puerta y los tres caminos;          │ -                        │ 31      │
+│          │               │ Reikiavik; periódico; aeropuerto: mensaje de Malaya          │                          │         │
+│          │               │ (Bruselas), correos en crisis; vuelo a Madrid a última hora  │                          │         │
+│          │               │ de la tarde (4 h 30): el hombre del avión ("Souk", Magreb);  │                          │         │
+│          │               │ cancela el vuelo a Colombia; aterriza casi a medianoche;     │                          │         │
+│          │               │ fila larga en migración (pasada la medianoche); autobús      │                          │         │
+│          │               │ nocturno; llamada del cliente más antiguo; hotel; lo         │                          │         │
+│          │               │ arregla; lista; duerme pocas horas                           │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 47~      │ Mié  5 nov    │ Temprano: escribe a Elizabeth (casi medianoche en Colombia); │ -                        │ 32-33   │
+│          │               │ correos hasta las 8 a. m. (la pista 5 abre mañana a las 3 p. │                          │         │
+│          │               │ m.); extiende el hotel una noche; lavandería; coworking      │                          │         │
+│          │               │ (Magreb); gambas; revistas; Reina Sofía (Guernica, Juan      │                          │         │
+│          │               │ Gris); manda los abrigos a la lavandería del hotel (listos   │                          │         │
+│          │               │ mañana antes del mediodía); correo a clientes (tickets); en  │                          │         │
+│          │               │ Muwi, Nguyen y Kendrick; sesión corta con Elizabeth (cuero,  │                          │         │
+│          │               │ espejo); Malaya: Ypres, pausa, Alexis volvió a Alemania;     │                          │         │
+│          │               │ diario; sueño del desierto                                   │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 48       │ Jue  6 nov    │ Despierta con la garganta seca (no recuerda el sueño); antes │ Fez 2/215                │ 34-35   │
+│          │               │ de las 7 a. m. faltan menos de 9 h; deduce Fez               │                          │         │
+│          │               │ (marroquinería); desayuno: vuelos directos solo vie/dom      │                          │         │
+│          │               │ (agotados); compra Málaga-Fez 22:30; llamada de su madre;    │                          │         │
+│          │               │ tren Madrid-Málaga (100 €, llega 20:00); encuentra los       │                          │         │
+│          │               │ abrigos limpios en el clóset; recupera el termo; deja el     │                          │         │
+│          │               │ hotel poco antes del mediodía; 15:00 abre pista 5 (215       │                          │         │
+│          │               │ asignados, cierre lunes 12:00); 2 de 215; reserva 5 noches   │                          │         │
+│          │               │ en Fez; pausa con Bartolomé; despega poco después de las     │                          │         │
+│          │               │ 22:30; ~medianoche aterriza en Fez; duerme en el aeropuerto  │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 49~      │ Vie  7 nov    │ Policía ("ya casi amanece"); vuelve a dormir; taxi (100      │ Global 11.885            │ 35-37   │
+│          │               │ dírhams); Puerta Azul; se pierde; un niño lo guía al riad    │ Fez 2/215                │         │
+│          │               │ (casi las 10 a. m.; adelanta el reloj, que seguía en hora de │                          │         │
+│          │               │ Islandia); té en la terraza; Hammam; correo de Manuel        │                          │         │
+│          │               │ (software pospuesto); 2 de 215, menos de 72 h, 11.885        │                          │         │
+│          │               │ participantes; cuscús y tajín; mapa y té con el vendedor;    │                          │         │
+│          │               │ vuelve al riad; trabaja ~1 h; Bartolomé ya tiene su pista en │                          │         │
+│          │               │ Barcelona (en pausa) y propone una nakama; se duerme         │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 50~      │ Sáb  8 nov    │ 4:12 a. m. despierta del sueño del juego de meditación       │ Fez 8/215                │ 38      │
+│          │               │ (Sara, el espejo); en Muwi: 8 de 215; termo vacío (lo vació  │                          │         │
+│          │               │ en Málaga); correo: ideas para la plataforma de tickets;     │                          │         │
+│          │               │ responde a Manuel; revisa el banco; Excel con las fechas del │                          │         │
+│          │               │ viaje (ya es noviembre); ventana de congelamiento de         │                          │         │
+│          │               │ diciembre a enero; casi 7 a. m.: agua y té en la terraza con │                          │         │
+│          │               │ una pareja portuguesa; diario; amanecer; Polaroid. José      │                          │         │
+│          │               │ espera hallar la pista este día (cap. 37)                    │                          │         │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 51~      │ Dom  9 nov    │ (No narrado; la pista 5 sigue abierta)                       │ -                        │ -       │
+├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
+│ 52       │ Lun 10 nov    │ 12:00 cierra la pista 5                                      │ -                        │ 35, 37  │
+└──────────┴───────────────┴──────────────────────────────────────────────────────────────┴──────────────────────────┴─────────┘
 
 VENTANAS DE LAS PISTAS
-El reloj de cada pista corre desde que se libera y es igual para todos los asignados (cap. 7; cap. 35: la fecha límite aparece al abrir).
-- Pista 1 (Cartagena): abre día 1 (10 a. m.), 72 h → cierra día 4 (10 a. m.).
-- Pista 2 (Flores): abre día 13 (~10 a. m.), cierra día 16 (~10 a. m.), 72 h. 8.500 asignados, 137 la completan. ("Casi veintitrés horas" del cap. 13 se leen hacia las 11 a. m. del sábado, tras la charla con James.)
-- Pista 3 (Bermudas): abre día 33 (11 a. m.), cierra día 36 (~11 a. m.), 72 h. 71 asignados.
-- Pista 4 (Reikiavik): abre día 42 (~7 a. m. hora de Islandia), cierra día 44 (~7 p. m.), 60 h. 463 asignados, 257 la completan.   (52 h a las ~10 p. m. de Miami y 43 h a las ~7 a. m. de Miami equivalen a ~7 a. m. del viernes en Islandia.)
-- Pista 5 (Fez): abre día 48 (15:00 hora de España), cierra día 52 (lunes 12:00), ~93 h. 215 asignados. (63 h hacia las 10 p. m. del lunes en Islandia dan ~2 p. m. del jueves en España: encaja con margen de ~1 h.)
+┌───────┬───────────┬───────────────────────────────┬────────────────────────────────┬───────┬───────────┬───────────┐
+│ Pista │ Ciudad    │ Abre (hora local)             │ Cierra (hora local)            │ Dur.  │ Asignados │ Completan │
+├───────┼───────────┼───────────────────────────────┼────────────────────────────────┼───────┼───────────┼───────────┤
+│ 1     │ Cartagena │ Día 1 · sáb 20 sep, ~10 a. m. │ Día 4 · mar 23 sep, ~10 a. m.  │ 72 h  │ -         │ -         │
+├───────┼───────────┼───────────────────────────────┼────────────────────────────────┼───────┼───────────┼───────────┤
+│ 2     │ Flores    │ Día 13 · jue 2 oct, ~10 a. m. │ Día 16 · dom 5 oct, ~10 a. m.  │ 72 h  │ 8.500     │ 137       │
+├───────┼───────────┼───────────────────────────────┼────────────────────────────────┼───────┼───────────┼───────────┤
+│ 3     │ Bermudas  │ Día 33 · mié 22 oct, 11 a. m. │ Día 36 · sáb 25 oct, ~11 a. m. │ 72 h  │ 71        │ -         │
+├───────┼───────────┼───────────────────────────────┼────────────────────────────────┼───────┼───────────┼───────────┤
+│ 4     │ Reikiavik │ Día 42 · vie 31 oct, ~7 a. m. │ Día 44 · dom 2 nov, ~7 p. m.   │ 60 h  │ 463       │ 257       │
+├───────┼───────────┼───────────────────────────────┼────────────────────────────────┼───────┼───────────┼───────────┤
+│ 5     │ Fez       │ Día 48 · jue 6 nov, 15:00     │ Día 52 · lun 10 nov, 12:00     │ ~93 h │ 215       │ -         │
+└───────┴───────────┴───────────────────────────────┴────────────────────────────────┴───────┴───────────┴───────────┘
+
+Sueños (Día · Sueño · Cap.; "→" = durante la noche entre dos días)
+┌──────────┬──────────────────────────────────────────────────────────────┬─────────┐
+│ Día      │ Sueño                                                        │ Cap.    │
+├──────────┼──────────────────────────────────────────────────────────────┼─────────┤
+│ 8→9      │ Huye por la selva de un jaguar que lo derriba; un hombre     │ 8       │
+│          │ pintado de blanco le toca la frente y lo lanza a la          │         │
+│          │ oscuridad (despierta a las 4 a. m.).                         │         │
+├──────────┼──────────────────────────────────────────────────────────────┼─────────┤
+│ 14→15    │ En el hostal de Guatemala, unas pirámides le dicen que está  │ 12      │
+│          │ equivocado y Sara le muestra un espejo con su reflejo en     │         │
+│          │ versión femenina.                                            │         │
+├──────────┼──────────────────────────────────────────────────────────────┼─────────┤
+│ 21→22    │ El padre le grita a la madre, con el labio roto y un ojo     │ 16      │
+│          │ morado, y empuja a su hermano.                               │         │
+├──────────┼──────────────────────────────────────────────────────────────┼─────────┤
+│ 21→22    │ El regazo: de niño, su madre lo consuela y le tararea una    │ 16      │
+│          │ canción mientras llora en silencio.                          │         │
+├──────────┼──────────────────────────────────────────────────────────────┼─────────┤
+│ 39→40    │ En una juguetería de juguetes encadenados, arma un           │ 21      │
+│          │ rompecabezas con la ayuda de los juguetes, que se van        │         │
+│          │ liberando (despierta a las 3:50 a. m.).                      │         │
+├──────────┼──────────────────────────────────────────────────────────────┼─────────┤
+│ 42→43    │ Es una gota de agua que sigue el cauce del río hasta llegar  │ 25      │
+│          │ al mar.                                                      │         │
+├──────────┼──────────────────────────────────────────────────────────────┼─────────┤
+│ 46       │ En el minibús, una puerta con un espejo y dos caminos (él    │ 31      │
+│          │ demacrado, un hombre mayor sereno o uno rico y prepotente) y │         │
+│          │ una voz que le pide escoger.                                 │         │
+├──────────┼──────────────────────────────────────────────────────────────┼─────────┤
+│ 47→48    │ Camina solo por un desierto de dunas idénticas, con una sed  │ 33      │
+│          │ insoportable.                                                │         │
+├──────────┼──────────────────────────────────────────────────────────────┼─────────┤
+│ 49→50    │ Juega un videojuego de meditación (un hombre que respira)    │ 38      │
+│          │ mientras Sara se queja; ella desaparece y queda su espejo en │         │
+│          │ la habitación de Bogotá.                                     │         │
+└──────────┴──────────────────────────────────────────────────────────────┴─────────┘
