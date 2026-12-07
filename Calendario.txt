@@ -204,28 +204,28 @@ Calendario
 │          │               │ espejo); Malaya: Ypres, pausa, Alexis volvió a Alemania;     │                          │         │
 │          │               │ diario; sueño del desierto                                   │                          │         │
 ├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 48       │ Jue  6 nov    │ Despierta con la garganta seca (no recuerda el sueño); antes │ Fez 2/215                │ 34-35   │
+│ 48       │ Jue  6 nov    │ Despierta con la garganta seca (no recuerda el sueño); antes │ Fez 2/2015               │ 34-35   │
 │          │               │ de las 7 a. m. faltan menos de 9 h; deduce Fez               │                          │         │
 │          │               │ (marroquinería); desayuno: vuelos directos solo vie/dom      │                          │         │
 │          │               │ (agotados); compra Málaga-Fez 22:30; llamada de su madre;    │                          │         │
 │          │               │ tren Madrid-Málaga (100 €, llega 20:00); encuentra los       │                          │         │
 │          │               │ abrigos limpios en el clóset; recupera el termo; deja el     │                          │         │
-│          │               │ hotel poco antes del mediodía; 15:00 abre pista 5 (215       │                          │         │
-│          │               │ asignados, cierre lunes 12:00); 2 de 215; reserva 5 noches   │                          │         │
+│          │               │ hotel poco antes del mediodía; 15:00 abre pista 5 (2015      │                          │         │
+│          │               │ asignados, cierre lunes 12:00); 2 de 2015; reserva 5 noches  │                          │         │
 │          │               │ en Fez; pausa con Bartolomé; despega poco después de las     │                          │         │
 │          │               │ 22:30; ~medianoche aterriza en Fez; duerme en el aeropuerto  │                          │         │
 ├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
 │ 49~      │ Vie  7 nov    │ Policía ("ya casi amanece"); vuelve a dormir; taxi (100      │ Global 11.885            │ 35-37   │
-│          │               │ dírhams); Puerta Azul; se pierde; un niño lo guía al riad    │ Fez 2/215                │         │
+│          │               │ dírhams); Puerta Azul; se pierde; un niño lo guía al riad    │ Fez 2/2015               │         │
 │          │               │ (casi las 10 a. m.; adelanta el reloj, que seguía en hora de │                          │         │
 │          │               │ Islandia); té en la terraza; Hammam; correo de Manuel        │                          │         │
-│          │               │ (software pospuesto); 2 de 215, menos de 72 h, 11.885        │                          │         │
+│          │               │ (software pospuesto); 2 de 2015, menos de 72 h, 11.885       │                          │         │
 │          │               │ participantes; cuscús y tajín; mapa y té con el vendedor;    │                          │         │
 │          │               │ vuelve al riad; trabaja ~1 h; Bartolomé ya tiene su pista en │                          │         │
 │          │               │ Barcelona (en pausa) y propone una nakama; se duerme         │                          │         │
 ├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 50~      │ Sáb  8 nov    │ 4:12 a. m. despierta del sueño del juego de meditación       │ Fez 8/215                │ 38-39   │
-│          │               │ (Sara, el espejo); en Muwi: 8 de 215; termo vacío (lo vació  │                          │         │
+│ 50~      │ Sáb  8 nov    │ 4:12 a. m. despierta del sueño del juego de meditación       │ Fez 8/2015               │ 38-39   │
+│          │               │ (Sara, el espejo); en Muwi: 8 de 2015; termo vacío (lo vació │                          │         │
 │          │               │ en Málaga); correo: ideas para la plataforma de tickets;     │                          │         │
 │          │               │ responde a Manuel; revisa el banco; Excel con las fechas del │                          │         │
 │          │               │ viaje (ya es noviembre); ventana de congelamiento de         │                          │         │
@@ -256,7 +256,7 @@ VENTANAS DE LAS PISTAS
 ├───────┼───────────┼───────────────────────────────┼────────────────────────────────┼───────┼───────────┼───────────┤
 │ 4     │ Reikiavik │ Día 42 · vie 31 oct, ~7 a. m. │ Día 44 · dom 2 nov, ~7 p. m.   │ 60 h  │ 463       │ 257       │
 ├───────┼───────────┼───────────────────────────────┼────────────────────────────────┼───────┼───────────┼───────────┤
-│ 5     │ Fez       │ Día 48 · jue 6 nov, 15:00     │ Día 52 · lun 10 nov, 12:00     │ ~93 h │ 215       │ -         │
+│ 5     │ Fez       │ Día 48 · jue 6 nov, 15:00     │ Día 52 · lun 10 nov, 12:00     │ ~93 h │ 2015      │ -         │
 └───────┴───────────┴───────────────────────────────┴────────────────────────────────┴───────┴───────────┴───────────┘
 
 Sueños (Día · Sueño · Cap.; "→" = durante la noche entre dos días)
