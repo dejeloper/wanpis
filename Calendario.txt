@@ -224,7 +224,7 @@ Calendario
 │          │               │ vuelve al riad; trabaja ~1 h; Bartolomé ya tiene su pista en │                          │         │
 │          │               │ Barcelona (en pausa) y propone una nakama; se duerme         │                          │         │
 ├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 50~      │ Sáb  8 nov    │ 4:12 a. m. despierta del sueño del juego de meditación       │ Fez 8/2015               │ 38-39   │
+│ 50~      │ Sáb  8 nov    │ 4:12 a. m. despierta del sueño del juego de meditación       │ Fez 8/2015 → 18/2015     │ 38-40   │
 │          │               │ (Sara, el espejo); en Muwi: 8 de 2015; termo vacío (lo vació │                          │         │
 │          │               │ en Málaga); correo: ideas para la plataforma de tickets;     │                          │         │
 │          │               │ responde a Manuel; revisa el banco; Excel con las fechas del │                          │         │
@@ -237,7 +237,12 @@ Calendario
 │          │               │ compra gafas; almuerza kefta; aprende frases en árabe; evita │                          │         │
 │          │               │ un callejón peligroso; cree que lo siguen; se pierde y deja  │                          │         │
 │          │               │ el mapa; rechaza entrar a un local; ve a un hombre familiar; │                          │         │
-│          │               │ regresa al atardecer a la Puerta Azul y entra a una pizzería │                          │         │
+│          │               │ regresa al atardecer a la Puerta Azul y entra a una pizzería;│                          │         │
+│          │               │ cena con vista a la puerta; en Muwi: 18 de 2015; reconoce a  │                          │         │
+│          │               │ Ryumi/Ryusei Takamine (Rock Two Night, desaparecido) y       │                          │         │
+│          │               │ conversan sobre los caminos elegidos; él le pide             │                          │         │
+│          │               │ discreción; ve al rubio altanero de Bermudas con su          │                          │         │
+│          │               │ acompañante (se van sin hablar); vuelve al riad              │                          │         │
 ├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
 │ 51~      │ Dom  9 nov    │ (No narrado; la pista 5 sigue abierta)                       │ -                        │ -       │
 ├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
