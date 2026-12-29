@@ -244,9 +244,17 @@ Calendario
 │          │               │ discreción; ve al rubio altanero de Bermudas con su          │                          │         │
 │          │               │ acompañante (se van sin hablar); vuelve al riad              │                          │         │
 ├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 51~      │ Dom  9 nov    │ (No narrado; la pista 5 sigue abierta)                       │ -                        │ -       │
+│ 51~      │ Dom  9 nov    │ Tour con Nadir (Palacio Real, tumbas meriníes, Al-           │ Fez 18/2015 → 24/2015    │ 41-42   │
+│          │               │ Qarawiyyin); en Seffarine reconoce a Ryūsei, deduce la       │ José nº 24               │         │
+│          │               │ librería ambulante y obtiene la 5ª pista (nº 24); cena;      │                          │         │
+│          │               │ acuerda tour a Chefchaouen para mañana (antes de 7 a. m.)    │                          │         │
 ├──────────┼───────────────┼──────────────────────────────────────────────────────────────┼──────────────────────────┼─────────┤
-│ 52       │ Lun 10 nov    │ 12:00 cierra la pista 5                                      │ -                        │ 35, 37  │
+│ 52       │ Lun 10 nov    │ 5 a. m. despierta; tour a Chefchaouen; al mediodía cierra la │ Global 8.977             │ 42      │
+│          │               │ pista 5 (24 de 2015 completan) e inicia Log Pose (<10 h);    │ Fez 24/2015              │         │
+│          │               │ atardecer en la montaña azul; regresa a Fez; coordina        │                          │         │
+│          │               │ nakamas (Bartolomé, Malaya, Alexis; Sophie pendiente);       │                          │         │
+│          │               │ compra vuelo a París para mañana noche; notificación de 6ª   │                          │         │
+│          │               │ pista: "¡Corran a Europa!"                                   │                          │         │
 └──────────┴───────────────┴──────────────────────────────────────────────────────────────┴──────────────────────────┴─────────┘
 
 VENTANAS DE LAS PISTAS
@@ -261,7 +269,7 @@ VENTANAS DE LAS PISTAS
 ├───────┼───────────┼───────────────────────────────┼────────────────────────────────┼───────┼───────────┼───────────┤
 │ 4     │ Reikiavik │ Día 42 · vie 31 oct, ~7 a. m. │ Día 44 · dom 2 nov, ~7 p. m.   │ 60 h  │ 463       │ 257       │
 ├───────┼───────────┼───────────────────────────────┼────────────────────────────────┼───────┼───────────┼───────────┤
-│ 5     │ Fez       │ Día 48 · jue 6 nov, 15:00     │ Día 52 · lun 10 nov, 12:00     │ ~93 h │ 2015      │ -         │
+│ 5     │ Fez       │ Día 48 · jue 6 nov, 15:00     │ Día 52 · lun 10 nov, 12:00     │ ~93 h │ 2015      │ 24        │
 └───────┴───────────┴───────────────────────────────┴────────────────────────────────┴───────┴───────────┴───────────┘
 
 Sueños (Día · Sueño · Cap.; "→" = durante la noche entre dos días)
@@ -299,4 +307,8 @@ Sueños (Día · Sueño · Cap.; "→" = durante la noche entre dos días)
 │ 49→50    │ Juega un videojuego de meditación (un hombre que respira)    │ 38      │
 │          │ mientras Sara se queja; ella desaparece y queda su espejo en │         │
 │          │ la habitación de Bogotá.                                     │         │
+├──────────┼──────────────────────────────────────────────────────────────┼─────────┤
+│ 51→52    │ En una calle oscura ve un vaso de agua sobre una mesa; lo    │ 42      │
+│          │ bebe y, al dejarlo, sigue medio lleno. "El vaso está medio   │         │
+│          │ lleno".                                                      │         │
 └──────────┴──────────────────────────────────────────────────────────────┴─────────┘
